@@ -1,3 +1,6 @@
+import ListaCategorias from "../../components/categoria/listacategorias/ListaCategorias";
+import ModalCategoria from "../../components/categoria/modalcategoria/ModalCategoria";
+
 function Home() {
   return (
     <>
@@ -8,9 +11,9 @@ function Home() {
             <p className="text-xl">Crie aqui as categorias de produto</p>
 
             <div className="flex justify-around gap-4">
-                <div className='border rounded px-4 py-2 hover:bg-white hover:text-green-900'>
-                    Cadastrar Categoria
-                </div>
+
+              <ModalCategoria />
+
             </div>
           </div>
 
@@ -23,6 +26,7 @@ function Home() {
           </div>
         </div>
       </div>
+      <ListaCategorias/>
     </>
   );
 }
